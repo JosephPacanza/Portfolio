@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joseph Benedict Pacanza | Projects</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">MyPortfolio</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Me</a></li>
+                <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="page-hero-content">
+            <h1>My Projects</h1>
+            <p>A collection of my work and learning journey</p>
+        </div>
+    </section>
+
+    <section class="filter-section">
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-section">
+        <div class="projects-grid" id="projectsGrid">
+            <!-- Populated by JavaScript from JSON -->
+        </div>
+    </section>
+
+    <section class="journey-section">
+        <div class="section-header">
+            <h2>My Learning Path</h2>
+            <p>How I've grown as a developer</p>
+        </div>
+        <div class="journey-cards">
+            <div class="journey-card">
+                <div class="journey-year">Year 1</div>
+                <h3>Foundations</h3>
+                <ul>
+                    <li>Learned Python & basic programming concepts</li>
+                    <li>Built simple console applications</li>
+                    <li>Studied data structures basics</li>
+                    <li>First HTML/CSS website</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Joseph Benedict Pacanza.</p>
+            <div class="social-links">
+                <a href="https://github.com/JosephPacanza" aria-label="GitHub">GitHub</a>
+                <a href="https://www.linkedin.com/in/joseph-benedict-pacanza-678479408/" aria-label="LinkedIn">LinkedIn</a>
+                <a href="mailto:josephbenedictpacanza@gmail.com" aria-label="Email">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

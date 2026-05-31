@@ -1,0 +1,106 @@
+{
+  "skills": [
+    {
+      "name": "HTML5",
+      "category": "frontend",
+      "level": 85,
+      "icon": ""
+    },
+    {
+      "name": "CSS3",
+      "category": "frontend",
+      "level": 80,
+      "icon": ""
+    },
+    {
+      "name": "JavaScript",
+      "category": "frontend",
+      "level": 75,
+      "icon": ""
+    },
+    {
+      "name": "Python",
+      "category": "backend",
+      "level": 80,
+      "icon": ""
+    },
+    {
+      "name": "Java",
+      "category": "backend",
+      "level": 70,
+      "icon": ""
+    },
+    {
+      "name": "SQL",
+      "category": "database",
+      "level": 72,
+      "icon": ""
+    },
+    {
+      "name": "Git & GitHub",
+      "category": "tools",
+      "level": 78,
+      "icon": ""
+    },
+    {
+      "name": "VS Code",
+      "category": "tools",
+      "level": 90,
+      "icon": ""
+    },
+    {
+      "name": "Figma",
+      "category": "design",
+      "level": 60,
+      "icon": ""
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Personal Portfolio Website",
+      "category": "web",
+      "description": "A responsive portfolio website built with HTML, CSS, and JavaScript to showcase my projects and skills. Features smooth animations and mobile-first design.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON"
+      ],
+      "image": "portfolio",
+      "github": "#",
+      "live": "#",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Nutrifit",
+      "category": "design",
+      "description": "A complete UI/UX design for a nutrition and fitness web application. Designed user flows, high-fidelity mockups, and interactive prototypes in Figma.",
+      "technologies": [
+        "Figma",
+        "Prototyping",
+        "UI Design"
+      ],
+      "image": "nutrifit",
+      "github": "#",
+      "live": "#",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "title": "DriveZoneRental",
+      "category": "design",
+      "description": "A car rental web application UI design created in Figma. Features a clean booking interface, vehicle browsing, and user dashboard with modern aesthetics.",
+      "technologies": [
+        "Figma",
+        "UI Design",
+        "Web Design"
+      ],
+      "image": "drivezone",
+      "github": "#",
+      "live": "#",
+      "featured": false
+    }
+  ]
+}

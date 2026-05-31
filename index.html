@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joseph Benedict Pacanza | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">MyPortfolio</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Me</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-title">Joseph Benedict Pacanza</h1>
+            <p class="hero-subtitle">IT Student & Aspiring Developer</p>
+            <p class="hero-description">
+                Passionate about building clean, functional, and user-friendly web applications. 
+                Currently exploring the world of software development one project at a time.
+            </p>
+            <div class="hero-buttons">
+                <a href="portfolio.html" class="btn btn-primary">View My Work</a>
+                <a href="about.html" class="btn btn-secondary">About Me</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-card">
+                <div class="code-window">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <pre class="code-body">
+<span class="code-keyword">const</span> <span class="code-var">student</span> = {
+  <span class="code-prop">name</span>: <span class="code-string">"Joseph Benedict Pacanza"</span>,
+  <span class="code-prop">major</span>: <span class="code-string">"Information Technology"</span>,
+  <span class="code-prop">year</span>: <span class="code-number">3</span>,
+  <span class="code-prop">passion</span>: <span class="code-string">"Building things"</span>,
+  <span class="code-prop">learning</span>: [<span class="code-string">"Web Dev"</span>, 
+              <span class="code-string">"UI/UX Design"</span>],
+  <span class="code-prop">coffee</span>: <span class="code-bool">true</span>
+};
+
+<span class="code-comment">// Currently building my future...</span>
+<span class="code-keyword">student</span>.<span class="code-func">grow</span>();
+                    </pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <span class="stat-number" data-target="3">0</span>
+                <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="4">0</span>
+                <span class="stat-label">Languages Learned</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="3">0</span>
+                <span class="stat-label">Years of Study</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="1000">0</span>
+                <span class="stat-label">Cups of Coffee</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills-preview">
+        <div class="section-header">
+            <h2>What I Work With</h2>
+            <p>Technologies and tools I've been learning</p>
+        </div>
+        <div class="skills-grid" id="skillsPreview">
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Joseph Benedict Pacanza.</p>
+            <div class="social-links">
+                <a href="https://github.com/JosephPacanza" aria-label="GitHub">GitHub</a>
+                <a href="https://www.linkedin.com/in/joseph-benedict-pacanza-678479408/" aria-label="LinkedIn">LinkedIn</a>
+                <a href="mailto:josephbenedictpacanza@gmail.com" aria-label="Email">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
